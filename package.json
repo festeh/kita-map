@@ -1,0 +1,19 @@
+{
+  "name": "kita-map",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "geocode": "tsx src/geocode-cli.ts",
+    "dev": "npm run geocode && vite",
+    "build": "npm run geocode && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@types/leaflet": "^1.9.16",
+    "@types/node": "^22.15.3",
+    "leaflet": "^1.9.4",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
